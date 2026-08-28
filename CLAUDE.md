@@ -21,7 +21,7 @@ https://dragoninvensions.github.io/GeburtstagJenny/ — ein Push auf `main` gen�
 | `logo.svg`, `logo.png` | Party-Logo. Das SVG zeigt die Seite an, das PNG dient als Favicon und Vorschaubild beim Teilen. |
 | `smarttap_logo.png` | Logo des Sponsors im Fußbereich, verlinkt auf smarttap-offical.de. |
 | `.github/workflows/static.yml` | Deploy nach GitHub Pages, ausgelöst durch Push auf `main`. |
-| `.github/ISSUE_TEMPLATE/` | Issue-Vorlagen (Funktion, Fehler, Aussehen) für Jakob und den Autopiloten. |
+| `.github/ISSUE_TEMPLATE/` | Issue-Vorlagen (Funktion, Fehler, Aussehen). |
 | `.claude/skills/` | Die fünf Repo-Skills, siehe unten. Nicht verändern. |
 
 Es gibt keine `package.json`, kein `node_modules`, keinen Bundler und keine Tests.
@@ -79,11 +79,11 @@ Issue auf GitHub  →  Branch feature/<name>  →  Commits (deutsch)  →  Pull 
 Details stehen im Skill `arbeitsablauf`; wie ein Issue ohne Rückfragemöglichkeit bis zum
 fertigen PR durchgearbeitet wird, im Skill `issue-umsetzen`.
 
-Auf Jakobs Sekretär-Server läuft ein **Autopilot**: Er sieht neue Issues dieses Kontos
-innerhalb weniger Minuten, lässt Claude Code daran arbeiten und reicht das Ergebnis als
-Pull Request ein. Gemergt wird nie automatisch — das macht Jakob von Hand. Issues mit dem
-Label **`kein-autopilot`** bleiben unangetastet. Braucht ein Issue gar keinen Code, wird
-das als Kommentar am Issue vermerkt statt ein leerer PR geöffnet.
+Aus einem Issue wird hier **nie von allein Code**: Issues sind die Sammelstelle für
+Wünsche und Fehler. Kein Dienst, kein Timer und keine GitHub Action nimmt sich ein Issue
+selbsttätig vor — gearbeitet wird erst, wenn Jakob die Umsetzung ausdrücklich beauftragt.
+Wie das dann abläuft, steht im Skill `issue-umsetzen`. Braucht ein Issue gar keinen Code, wird das als
+Kommentar am Issue vermerkt, statt einen leeren PR zu öffnen.
 
 ## Fallstricke
 
